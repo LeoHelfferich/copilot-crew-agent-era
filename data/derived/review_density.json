@@ -1,0 +1,232 @@
+{
+"Marker-Inc-Korea/AutoRAG": {
+"merged": 181,
+"approved": 64,
+"incomplete": false
+},
+"CMS-Enterprise/easi-app": {
+"merged": 430,
+"approved": 208,
+"incomplete": false
+},
+"zenml-io/zenml": {
+"merged": 773,
+"approved": 683,
+"incomplete": false
+},
+"CybercentreCanada/assemblyline-ui": {
+"merged": 236,
+"approved": 61,
+"incomplete": false
+},
+"Alfresco/acs-deployment": {
+"merged": 132,
+"approved": 131,
+"incomplete": false
+},
+"ONE-F-M/one_fm": {
+"merged": 967,
+"approved": 678,
+"incomplete": false
+},
+"MultiQC/MultiQC": {
+"merged": 317,
+"approved": 0,
+"incomplete": false
+},
+"ant-design/ant-design": {
+"merged": 1750,
+"approved": 1623,
+"incomplete": false
+},
+"home-assistant/brands": {
+"merged": 1278,
+"approved": 971,
+"incomplete": false
+},
+"KeychainMDIP/kc": {
+"merged": 258,
+"approved": 10,
+"incomplete": false
+},
+"openstack-k8s-operators/designate-operator": {
+"merged": 124,
+"approved": 48,
+"incomplete": false
+},
+"KittyCAD/modeling-app": {
+"merged": 2343,
+"approved": 1918,
+"incomplete": false
+},
+"JesusFilm/core": {
+"merged": 1872,
+"approved": 1465,
+"incomplete": false
+},
+"worldcoin/orb-software": {
+"merged": 353,
+"approved": 133,
+"incomplete": false
+},
+"IntersectMBO/ouroboros-consensus": {
+"merged": 223,
+"approved": 143,
+"incomplete": false
+},
+"grafana/loki": {
+"merged": 3607,
+"approved": 2179,
+"incomplete": false
+},
+"openstack-k8s-operators/manila-operator": {
+"merged": 123,
+"approved": 100,
+"incomplete": false
+},
+"JabRef/jabref": {
+"merged": 1082,
+"approved": 998,
+"incomplete": false
+},
+"bazel-contrib/bazel-gazelle": {
+"merged": 157,
+"approved": 0,
+"incomplete": false
+},
+"ErikEJ/EFCorePowerTools": {
+"merged": 237,
+"approved": 0,
+"incomplete": false
+},
+"dxos/dxos": {
+"merged": 1562,
+"approved": 0,
+"incomplete": false
+},
+"OpenMage/magento-lts": {
+"merged": 421,
+"approved": 225,
+"incomplete": false
+},
+"NvTimLiu/spark-rapids": {
+"merged": null,
+"approved": null,
+"incomplete": false
+},
+"Consensys/gnark": {
+"merged": null,
+"approved": null,
+"incomplete": false
+},
+"getsentry/self-hosted": {
+"merged": 118,
+"approved": 85,
+"incomplete": false
+},
+"getsentry/sentry-dotnet": {
+"merged": 402,
+"approved": 357,
+"incomplete": false
+},
+"NethermindEth/juno": {
+"merged": 542,
+"approved": 256,
+"incomplete": false
+},
+"paradigmxyz/reth": {
+"merged": 5149,
+"approved": 4737,
+"incomplete": false
+},
+"refactor-group/refactor-platform-rs": {
+"merged": 56,
+"approved": 55,
+"incomplete": false
+},
+"MultiDirectoryLab/MultiDirectory": {
+"merged": 214,
+"approved": 0,
+"incomplete": false
+},
+"Automattic/wp-calypso": {
+"merged": 7675,
+"approved": 4411,
+"incomplete": false
+},
+"TryGhost/Ghost": {
+"merged": 3098,
+"approved": 26,
+"incomplete": false
+},
+"MicrosoftDocs/SupportArticles-docs": {
+"merged": 243,
+"approved": 0,
+"incomplete": false
+},
+"Azure/cyclecloud-slurm": {
+"merged": 89,
+"approved": 82,
+"incomplete": false
+},
+"apache/skywalking-banyandb": {
+"merged": 181,
+"approved": 176,
+"incomplete": false
+},
+"SciML/BoundaryValueDiffEq.jl": {
+"merged": 89,
+"approved": 0,
+"incomplete": false
+},
+"wailsapp/wails": {
+"merged": 247,
+"approved": 176,
+"incomplete": false
+},
+"quiltdata/quilt": {
+"merged": 364,
+"approved": 356,
+"incomplete": false
+},
+"OPCFoundation/UA-.NETStandard": {
+"merged": 214,
+"approved": 206,
+"incomplete": false
+},
+"Amsterdam/design-system-prototypes": {
+"merged": 53,
+"approved": 18,
+"incomplete": false
+},
+"mlflow/mlflow-website": {
+"merged": 118,
+"approved": 24,
+"incomplete": false
+},
+"linkml/linkml": {
+"merged": 170,
+"approved": 145,
+"incomplete": false
+},
+"home-assistant/core": {
+"merged": 14332,
+"approved": 14255,
+"incomplete": false
+},
+"GEOS-ESM/swell": {
+"merged": 83,
+"approved": 57,
+"incomplete": false
+},
+"ansible/django-ansible-base": {
+"merged": 194,
+"approved": 146,
+"incomplete": false
+},
+"mui/mui-public": {
+"merged": 79,
+"approved": 60,
+"incomplete": false
+}
+}

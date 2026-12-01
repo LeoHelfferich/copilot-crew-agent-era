@@ -1,0 +1,9 @@
+data/raw/gha/
+data/raw/gha2024/
+data/derived/panels/
+__pycache__/
+*.gz
+data/raw/
+data/derived/panels_ctrl/
+data/derived/*.tmp
+data/derived/review_intensity.json

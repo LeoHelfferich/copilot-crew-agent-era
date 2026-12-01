@@ -1,0 +1,8 @@
+random arm NYT e0..5                          nT=423 nC=2762 +7.8% [-0.4,+12.7] placebo -5.1% [-11.6,+2.1]
+random arm NYT e1..5                          nT=423 nC=2762 +4.5% [-4.1,+10.2] placebo -5.1% [-11.9,+2.8]
+random arm NYT e0..11                         nT=423 nC=2762 +9.1% [-4.4,+15.5] placebo -5.1% [-11.6,+1.5]
+random arm teammates e1..5                    nT=423 nC=2762 +3.6% [-6.1,+9.4] placebo -3.7% [-11.0,+4.8]
+random arm teammates e1..11                   nT=423 nC=2762 +7.6% [-7.7,+14.7] placebo -3.7% [-11.1,+4.8]
+random arm vs never-marked e0..12             nT=423 nC=2204 +53.8% [+30.6,+67.3] placebo -26.4% [-33.2,-19.1]
+{'treated': 423, 'nyt_controls': 2762, 'never': 2204} {0: 2516, 1: 2439, 2: 2353, 3: 2258, 4: 2148, 5: 2006, 6: 1828, 7: 1625, 8: 1413, 9: 1196, 10: 990, 11: 804}
+JOBDONE

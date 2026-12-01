@@ -1,0 +1,116 @@
+{'trailer': 2094, 'botpr': 105, 'never': 738, 'later': 940}
+H1 human PRs, all controls                              nT=2094 nC=3906 post= +35.7% [ +28.0, +44.0] p=0.000 placebo= -5.8% [ -9.4, -2.2]
+R5 all PRs incl bots                                    nT=2094 nC=3906 post= +32.3% [ +25.3, +40.1] p=0.000 placebo= -5.4% [ -9.2, -1.8]
+R1 not-yet-treated only, e0..5                          nT=2094 nC=3168 post=  +9.3% [  +4.2, +14.1] p=0.000 placebo= -2.1% [ -6.0, +2.0]
+R2 never-marked only                                    nT=2094 nC= 738 post= +69.5% [ +52.2, +86.7] p=0.000 placebo=-28.8% [-34.8,-22.1]
+Active humans / month                                   nT=2094 nC=3906 post= +27.7% [ +20.2, +35.2] p=0.000 placebo= -5.2% [ -7.8, -2.8]
+Reverts (exploratory)                                   nT=2094 nC=3906 post= +23.5% [  +6.2, +45.1] p=0.004 placebo= -0.1% [-11.6, +9.4]
+R3 equal weight 90.4 [74.6, 108.3]
+H3 teammates (team minus adopter) vs full controls      nT=2093 nC=3906 post= +37.2% [ +28.0, +46.3] p=0.000 placebo= -4.8% [ -8.8, -0.6]
+H3 teammates vs controls minus top author               nT=2093 nC=3906 post= +39.9% [ +29.7, +51.1] p=0.000 placebo= -6.4% [-10.7, -1.9]
+H3 adopter own PRs vs control top author                nT=2093 nC=3906 post= +35.3% [ +22.4, +47.1] p=0.000 placebo=-10.8% [-17.1, -5.2]
+H2 low review (<= 2.08)                                 nT=1008 nC=3906 post= +34.6% [ +24.3, +44.6] p=0.000 placebo= -6.5% [-11.2, -1.8]
+H2 high review (> 2.08)                                 nT=1008 nC=3906 post= +36.7% [ +28.1, +44.5] p=0.000 placebo= -5.7% [ -9.5, -1.3]
+H2 diff high-low (log) {'logratio': 0.015620720374010966, 'ci': [-0.08832258551682837, 0.11621225818201038]}
+H2s_search low review (<= 0.69)                         nT=  22 nC=3906 post= +32.4% [  +7.0, +52.1] p=0.008 placebo=-11.2% [-24.4,+25.5]
+H2s_search high review (> 0.69)                         nT=  22 nC=3906 post= +38.7% [ +17.8, +76.5] p=0.000 placebo=-15.5% [-28.4, -3.8]
+H2s_search diff high-low (log) {'logratio': 0.04669770214831559, 'ci': [-0.17309357260805275, 0.370695382719278]}
+validation {'n': 43, 'rho': 0.48405386477077905}
+H2b merged-by-other low (<= 0.61)                       nT= 376 nC=3906 post= +36.5% [ +24.0, +46.3] p=0.000 placebo= -9.0% [-15.2, -3.4]
+H2b merged-by-other high                                nT= 375 nC=3906 post= +22.4% [ +10.1, +33.3] p=0.002 placebo= -4.6% [-14.6, +5.6]
+H4 core adopter                                         nT= 895 nC=3906 post= +37.0% [ +25.3, +47.3] p=0.000 placebo= -7.8% [-12.1, -2.9]
+H4 peripheral adopter                                   nT=1198 nC=3906 post= +34.5% [ +26.1, +43.3] p=0.000 placebo= -5.2% [ -9.7, -1.0]
+H4 diff core-peripheral (log) {'logratio': 0.01855188628247878, 'ci': [-0.09278756820306801, 0.11479581217125241]}
+diffusion {'peripheral': {'n': 1198, 'share_second_within_6m': 0.7504173622704507, 'share_second_ever': 0.9273789649415692, 'median_months_if_any': 2.0}, 'core': {'n': 895, 'share_second_within_6m': 0.6044692737430167, 'share_second_ever': 0.864804469273743, 'median_months_if_any': 3.0}}
+Bot-PR arm (never+later controls)                       nT= 105 nC=1678 post=  +4.4% [ -12.0, +16.2] p=0.801 placebo=-19.7% [-29.4,-11.3]
+NYT H1 human PRs e0..5                                  nT=2094 nC=3168 post=  +9.3% [  +3.9, +14.4] p=0.000 placebo= -2.1% [ -5.6, +1.6]
+NYT H1 human PRs e1..5 (no adoption month)              nT=2094 nC=3168 post=  +9.1% [  +3.5, +14.5] p=0.002 placebo= -2.1% [ -6.0, +1.9]
+NYT all PRs e0..5                                       nT=2094 nC=3168 post=  +8.2% [  +3.9, +12.9] p=0.000 placebo= -2.0% [ -6.1, +2.1]
+NYT active humans e0..5                                 nT=2094 nC=3168 post=  +5.4% [  +1.5,  +9.5] p=0.004 placebo= -2.1% [ -4.5, +0.4]
+NYT reverts e0..5                                       nT=2094 nC=3168 post=  +2.8% [ -11.1, +21.4] p=0.715 placebo= +2.6% [ -9.9,+12.5]
+NYT H3 teammates vs ctrl minus top author e1..5         nT=2093 nC=3168 post= +11.0% [  +4.4, +18.3] p=0.000 placebo= -3.7% [ -8.0, +0.6]
+NYT H3 teammates vs full ctrl e1..5                     nT=2093 nC=3168 post=  +8.3% [  +2.5, +14.2] p=0.002 placebo= -1.0% [ -5.0, +3.0]
+NYT H3 adopter vs ctrl top author e1..5                 nT=2093 nC=3168 post=  +8.7% [  -0.1, +17.8] p=0.054 placebo= -4.1% [-10.7, +2.2]
+NYT H2_review low (<= 2.08)                             nT=1008 nC=3168 post=  +6.7% [  +0.3, +13.0] p=0.046 placebo= -2.8% [ -8.0, +1.9]
+NYT H2_review high (> 2.08)                             nT=1008 nC=3168 post= +11.8% [  +6.1, +17.0] p=0.000 placebo= -2.0% [ -6.4, +2.4]
+NYT H2_review diff 0.04642004674615148 [-0.03085557826981228, 0.121980314380648]
+NYT H2b_merged_by_other low (<= 0.61)                   nT= 376 nC=3168 post=  +8.2% [  +0.9, +15.3] p=0.024 placebo= -5.7% [-11.8, +0.3]
+NYT H2b_merged_by_other high (> 0.61)                   nT= 375 nC=3168 post=  +3.1% [  -5.3,  +9.3] p=0.539 placebo= -0.8% [-12.1, +9.0]
+NYT H2b_merged_by_other diff -0.048871697898771924 [-0.15820247900159323, 0.04186421495544288]
+NYT H4_core_vs_peripheral low (<= 0.00)                 nT=1198 nC=3168 post=  +8.7% [  +3.1, +14.0] p=0.000 placebo= -1.5% [ -6.1, +2.9]
+NYT H4_core_vs_peripheral high (> 0.00)                 nT= 895 nC=3168 post= +10.2% [  +3.0, +17.0] p=0.002 placebo= -4.2% [ -8.7, +1.0]
+NYT H4_core_vs_peripheral diff 0.01428830013928882 [-0.07149130048721711, 0.0956460613150713]
+NYT team_size low (<= 20.00)                            nT=1070 nC=3168 post=  +6.8% [  +1.3, +13.6] p=0.014 placebo= +0.5% [ -4.3, +5.2]
+NYT team_size high (> 20.00)                            nT=1024 nC=3168 post=  +9.6% [  +4.3, +15.1] p=0.000 placebo= -2.4% [ -6.7, +1.7]
+NYT team_size diff 0.02564643141858232 [-0.05049782335935068, 0.09937710058982226]
+{
+"all|all": {
+"n": 2093,
+"within_6m": 0.5398948877209747,
+"within_12m": 0.7133301481127569,
+"median_if_any": 3.0
+},
+"core|all": {
+"n": 895,
+"within_6m": 0.4346368715083799,
+"within_12m": 0.6044692737430167,
+"median_if_any": 4.0
+},
+"core|large": {
+"n": 200,
+"within_6m": 0.575,
+"within_12m": 0.76,
+"median_if_any": 3.0
+},
+"core|mid": {
+"n": 291,
+"within_6m": 0.4536082474226804,
+"within_12m": 0.6460481099656358,
+"median_if_any": 3.0
+},
+"core|small": {
+"n": 404,
+"within_6m": 0.35148514851485146,
+"within_12m": 0.4975247524752475,
+"median_if_any": 5.0
+},
+"peripheral|all": {
+"n": 1198,
+"within_6m": 0.6185308848080133,
+"within_12m": 0.7946577629382304,
+"median_if_any": 2.0
+},
+"peripheral|large": {
+"n": 476,
+"within_6m": 0.7584033613445378,
+"within_12m": 0.9033613445378151,
+"median_if_any": 2.0
+},
+"peripheral|mid": {
+"n": 429,
+"within_6m": 0.5827505827505828,
+"within_12m": 0.7599067599067599,
+"median_if_any": 3.0
+},
+"peripheral|small": {
+"n": 293,
+"within_6m": 0.44368600682593856,
+"within_12m": 0.6689419795221843,
+"median_if_any": 3.0
+}
+}
+NYT agent-arm H1 e0..5                                  nT= 439 nC=3168 post= +13.7% [  +5.5, +21.1] p=0.000 placebo= -5.5% [-11.9, +1.2]
+NYT agent-arm H1 e1..5                                  nT= 439 nC=3168 post= +14.9% [  +6.2, +23.5] p=0.002 placebo= -5.5% [-11.8, +1.4]
+NYT agent-arm teammates e1..5                           nT= 438 nC=3168 post= +13.4% [  +4.5, +21.7] p=0.002 placebo= -5.4% [-11.6, +1.5]
+ALL-controls agent-arm H1 e0..12                        nT= 439 nC=3906 post= +42.1% [ +30.2, +53.9] p=0.000 placebo= -9.9% [-15.6, -3.0]
+NYT copilot-arm H1 e0..5                                nT=1655 nC=3168 post=  +7.6% [  +2.1, +12.9] p=0.004 placebo= -1.0% [ -5.1, +2.9]
+NYT copilot-arm H1 e1..5                                nT=1655 nC=3168 post=  +6.9% [  +1.0, +12.7] p=0.014 placebo= -1.0% [ -5.2, +3.2]
+NYT copilot-arm teammates e1..5                         nT=1655 nC=3168 post=  +6.3% [  +0.2, +12.7] p=0.046 placebo= +0.4% [ -3.8, +4.4]
+ALL-controls copilot-arm H1 e0..12                      nT=1655 nC=3906 post= +32.9% [ +24.4, +41.8] p=0.000 placebo= -4.5% [ -8.5, -0.8]
+EXTRA NYT H1 e0..11                                     nT=2094 nC=3168 post= +18.4% [ +11.4, +25.6] p=0.000 placebo= -2.1% [ -6.1, +1.8]
+EXTRA NYT H1 e6..11                                     nT=2094 nC=3168 post= +28.1% [ +18.1, +38.6] p=0.000 placebo= -2.1% [ -6.0, +1.7]
+EXTRA NYT teammates e1..11                              nT=2093 nC=3168 post= +18.6% [ +11.0, +26.3] p=0.000 placebo= -1.0% [ -5.1, +3.1]
+EXTRA discovery-free NYT e0..5                          nT= 134 nC= 893 post=  +4.1% [  -5.8, +14.2] p=0.484 placebo= -8.9% [-21.3, +2.8]
+EXTRA discovery-free NYT e0..11                         nT= 134 nC= 893 post=  +6.6% [  -6.1, +17.2] p=0.380 placebo= -8.9% [-21.4, +3.9]
+EXTRA discovery-free vs never-marked e0..12             nT= 134 nC= 738 post= +43.0% [ +21.2, +62.5] p=0.000 placebo=-29.2% [-39.8,-18.3]
+mean NYT controls by e {0: 1912, 1: 1609, 2: 1343, 3: 1128, 4: 965, 5: 844, 6: 754, 7: 675, 8: 598, 9: 517, 10: 436, 11: 359}
